@@ -1,0 +1,114 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  font-size: 90%;
+}
+
+.sidebar {
+  height: 100vh;
+  width: 20%;
+  position: fixed;
+  left: 0;
+  z-index: 1;
+}
+.main-content {
+  margin-left: 20%;
+  padding-top: 70px;
+  width: 100%;
+}
+
+.bg-primary {
+  background-color: #00426d !important;
+}
+.text-nav {
+  color: #00426d !important;
+  filter: brightness(1.5);
+}
+.bg-secondary {
+  background-color: #f1f2f6 !important;
+}
+
+.nav-shadow {
+  box-shadow: 10px 10px 20px 5px rgba(0, 0, 0, 0.5);
+}
+
+.btn-default {
+  background-color: #00426d;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.btn-default:hover {
+  background-color: #00426d;
+  color: #f1f2f6;
+  filter: brightness(1.8);
+}
+
+.floating-button {
+  position: fixed;
+  bottom: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+}
+
+.a-hover:hover {
+  background-color: #f2faff;
+}
+
+/* Media Navbar Responsive */
+@media (min-width: 831px) {
+  .none-navbar-desktop {
+    display: none;
+  }
+}
+@media (max-width: 830px) {
+  .none-navbar-mobile {
+    display: none;
+  }
+  .main-content {
+    margin-left: 0px;
+    padding-top: 70px;
+  }
+}
+/* End Media Navbar Responsive */
+
+/* Gaya untuk laptop */
+@media (min-width: 1024px) {
+  .d-none-desktop {
+    display: none;
+  }
+  .nav-desktop {
+    margin-left: 38%;
+    margin-right: 38%;
+    border-radius: 15px 15px 0px 0px;
+  }
+  .font-dekstop {
+    font-size: 20px;
+  }
+}
+
+/* Gaya untuk tablet */
+@media (min-width: 406px) and (max-width: 1023px) {
+  .d-none-desktop {
+    display: none;
+  }
+  .font-dekstop {
+    font-size: 15px;
+  }
+}
+
+/* Gaya untuk ponsel */
+@media (max-width: 406px) {
+  .d-none-mobile {
+    display: none;
+  }
+  .text-responsive {
+    font-size: 80%;
+  }
+}
+
+@media (max-width: 320px) {
+  .text-responsive {
+    font-size: 60%;
+  }
+}
